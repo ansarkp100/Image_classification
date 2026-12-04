@@ -1,0 +1,46 @@
+recipe_project  / 
+	api / 
+		admin.py
+		apps.py
+		models.py
+		tests.py
+		urls.py
+		views.py
+	recipe_generator / 
+		admin.py
+		apps.py
+		models.py
+		tests.py
+		urls.py
+		views.py
+		receipe_generator.py
+	recipe_project /
+		asgi.py
+		settings.py
+		urls.py
+		wsgi.py
+	scripts / 
+		build_image_index.py
+		create_image_recipe_dataset.py
+		explore_csv.py
+		explore_images.py
+		link_images_recipes.py
+		preprocess_data.py
+		train_with_linked_data.py
+		train_with_real_images.py
+	static
+	templates / home.html
+	models / 
+		final_model.h5
+		image_embedding.ny
+		image_index_meta.pkl
+		tf_toeknizer.pkl
+		training_history.json		
+	data /
+		linked_dataset / organized_images/ 
+				dataset_summary.csv
+		preprocessed / 
+	download_and _train.py
+	managa.py
+	uploads
+	venv

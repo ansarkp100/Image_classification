@@ -1,0 +1,67 @@
+
+About datasets:
+--------------
+
+1️⃣ x_train → (2000, 30000)
+
+	You have 2000 training samples
+
+	Each sample has 30000 values (pixels/features)
+
+2️⃣ y_train → (2000,)
+
+	You have 2000 labels (one label for each training sample)
+
+3️⃣ x_test → (400, 30000)
+
+	You have 400 test samples
+
+	Each sample also has 30000 values
+
+4️⃣ y_test → (400,)
+
+	You have 400 test labels
+
+	A CNN cannot work with (30000,) shape — it needs height × width × channels.
+
+	Your 30,000 pixels must correspond to some image size.
+
+	🔥 So what does “30000” mean?
+
+	30000 = height × width × channels
+
+Examples:
+
+100 × 100 × 3 = 30,000 → RGB 100×100 images
+
+150 × 200 × 1 = 30,000 → grayscale 150×200
+
+100 × 300 × 1 = 30,000 → grayscale 100×300
+
+
+MODEL:
+-----
+
+🔹 Conv2D (32 filters)
+
+	Extracts features from the image like edges, shapes, colors.
+
+🔹 MaxPooling2D
+
+	Reduces image size to keep important features and reduce computation.
+
+🔹 Second Conv + Pooling
+
+	Learns deeper features (patterns, textures).
+
+🔹 Flatten
+
+	Converts feature maps into a 1-D vector for the dense layers.
+
+🔹 Dense(64)
+
+	Learns combinations of features to make decisions.
+
+🔹 Dense(1, sigmoid)
+
+	Outputs probability (0 or 1) → used for binary classification.
